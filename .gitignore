@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# 개인 가계부 데이터는 GitHub에 올리지 않는다
+data/
+export*.csv
